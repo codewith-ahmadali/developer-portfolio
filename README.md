@@ -3,7 +3,7 @@
 My personal portfolio website designed to showcase my frontend web development projects, core skills, and contact details.
 
 ### 🔗 Live Demo
-* **View Live Site:** [Add your GitHub Pages link here once enabled]
+* **View Live Site:** [https://codewith-ahmadali.github.io/developer-portfolio/#]
 
 ### ✨ Features
 * **Responsive Design:** Mobile-first layout that works cleanly on all screen sizes.
